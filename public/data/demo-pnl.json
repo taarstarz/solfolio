@@ -1,0 +1,14 @@
+{
+  "data": {
+    "id": "6QJzieMYfp7yr3EdrePaQoG3Ghxs2wM98xSLRu8Xh56U",
+    "type": "wallet_pnl",
+    "attributes": {
+      "wallet_address": "6QJzieMYfp7yr3EdrePaQoG3Ghxs2wM98xSLRu8Xh56U",
+      "total_realized_pnl_usd": 0,
+      "total_unrealized_pnl_usd": 0,
+      "total_tokens": 0,
+      "networks": [],
+      "token_stats": []
+    }
+  }
+}
